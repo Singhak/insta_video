@@ -7340,3 +7340,1126 @@ Posting Next Reel...
 📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
 🎉 All videos in CSV have already been published to Instagram!
 Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #97] Number 6 - Six Flowers (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-032-number-6-six-flowers.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 6 - Six Flowers! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 6 - Six Flowers online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+   📦 Photo container created (ID: 18127329817955902).
+🎉 Instagram Photo Published! Media ID: 17991754334875273
+
+💬 Posting first comment with link to Instagram Media (17991754334875273)...
+   ✅ First comment posted successfully! Comment ID: 18364413484172272
+   💾 Updated D:\Hostiger_Deployment\Insta_video\images_metadata.csv with Instagram Media ID: 17991754334875273
+
+📦 Committing updated CSV to Git repository...
+📦 Committed repository changes (Update Instagram Media IDs in images_metadata.csv (1 posted))
+🚀 Pushing all updates (media, videos.db & CSVs) to GitHub (Singhak/insta_video)...
+✅ Git Push Successful!
+
+✨ Finished processing! 1 image(s) published.
+[Instagram Auto-Poster] Run finished: Sun 11/29/2026 17:15:53.30 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Sun 11/29/2026 21:00:02.10 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Sunday, 29-Nov-26 07:30:38 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"APna0DPjiTOHW2PSv_PL5kU"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Sunday, 29-Nov-26 07:30:38 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"APna0DPjiTOHW2PSv_PL5kU"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Sun 11/29/2026 21:00:38.14 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Mon 11/30/2026  9:00:02.41 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Sunday, 29-Nov-26 19:30:43 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AE4-5RWMzO7d8KsiN4zpVkb"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Sunday, 29-Nov-26 19:30:43 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AE4-5RWMzO7d8KsiN4zpVkb"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Mon 11/30/2026  9:00:43.70 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Mon 11/30/2026 15:00:02.03 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Monday, 30-Nov-26 01:30:38 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"Ait7hiY89FpkFMbfDDfW3N6"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Monday, 30-Nov-26 01:30:38 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"Ait7hiY89FpkFMbfDDfW3N6"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Mon 11/30/2026 15:00:38.28 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Tue 12/01/2026  9:19:28.71 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Monday, 30-Nov-26 19:51:39 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AderhKgKZyk09AHJgAqTtch"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Monday, 30-Nov-26 19:51:39 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AderhKgKZyk09AHJgAqTtch"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Tue 12/01/2026  9:21:46.23 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Tue 12/01/2026 15:00:01.98 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Tuesday, 01-Dec-26 01:30:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"A9vg-0hE5JE4eSdjuSRHevW"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Tuesday, 01-Dec-26 01:30:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"A9vg-0hE5JE4eSdjuSRHevW"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Tue 12/01/2026 15:00:37.58 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Tue 12/01/2026 21:00:02.40 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Tuesday, 01-Dec-26 07:30:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"Akwfb9EXR1BWpFb6Bi8Tj4g"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Tuesday, 01-Dec-26 07:30:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"Akwfb9EXR1BWpFb6Bi8Tj4g"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Tue 12/01/2026 21:00:36.42 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Wed 12/02/2026 10:30:43.29 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Tuesday, 01-Dec-26 21:01:17 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AQR5BcB8uJT0ivT5jFXOOWl"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Tuesday, 01-Dec-26 21:01:17 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AQR5BcB8uJT0ivT5jFXOOWl"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Wed 12/02/2026 10:31:18.56 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Wed 12/02/2026 16:11:12.60 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Wednesday, 02-Dec-26 02:41:47 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AHsBr51Xdbz0k4sO_pT27Sc"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Wednesday, 02-Dec-26 02:41:47 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AHsBr51Xdbz0k4sO_pT27Sc"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Wed 12/02/2026 16:11:48.71 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Wed 12/02/2026 21:28:26.23 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Wednesday, 02-Dec-26 07:59:02 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AGNtBT-3pJFZGvgtGbkWCRe"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Wednesday, 02-Dec-26 07:59:02 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AGNtBT-3pJFZGvgtGbkWCRe"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Wed 12/02/2026 21:29:03.72 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Thu 12/03/2026  9:42:29.60 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Wednesday, 02-Dec-26 20:13:07 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"ALg0zvA81nQYOA5zthBKEXE"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Wednesday, 02-Dec-26 20:13:07 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"ALg0zvA81nQYOA5zthBKEXE"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Thu 12/03/2026  9:43:08.18 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Thu 12/03/2026 15:00:01.66 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Thursday, 03-Dec-26 01:30:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"ACFgGVM2BCMkZNQOAPzTbGt"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Thursday, 03-Dec-26 01:30:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"ACFgGVM2BCMkZNQOAPzTbGt"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Thu 12/03/2026 15:00:37.96 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Thu 12/03/2026 21:14:22.70 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Thursday, 03-Dec-26 07:45:04 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"A6JL75pLIRGABgMLo6Mu-eE"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Thursday, 03-Dec-26 07:45:04 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"A6JL75pLIRGABgMLo6Mu-eE"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Thu 12/03/2026 21:15:05.68 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Fri 12/04/2026 15:00:01.87 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Friday, 04-Dec-26 01:30:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AqRSdYuGic9przC_d7xTaPY"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Friday, 04-Dec-26 01:30:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AqRSdYuGic9przC_d7xTaPY"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Fri 12/04/2026 15:00:37.21 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Fri 12/04/2026 21:08:58.61 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Friday, 04-Dec-26 07:39:33 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AEJtgwEJX7N6cMrg37T-KAb"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Friday, 04-Dec-26 07:39:33 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AEJtgwEJX7N6cMrg37T-KAb"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Fri 12/04/2026 21:09:34.11 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Sat 12/05/2026 15:00:02.84 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Saturday, 05-Dec-26 01:30:37 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AZTnOd3PmvxIRW-AxzECej3"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Saturday, 05-Dec-26 01:30:37 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AZTnOd3PmvxIRW-AxzECej3"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Sat 12/05/2026 15:00:38.64 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Sat 12/05/2026 21:12:29.49 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Saturday, 05-Dec-26 07:43:03 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AsG8pZ5I4lzjCaJAHVvT3nX"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Saturday, 05-Dec-26 07:43:03 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AsG8pZ5I4lzjCaJAHVvT3nX"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Sat 12/05/2026 21:13:04.92 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Sun 12/06/2026 15:38:12.21 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Sunday, 06-Dec-26 02:08:46 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AOG-fe5CASZl-pj0cmiVkpu"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Sunday, 06-Dec-26 02:08:46 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AOG-fe5CASZl-pj0cmiVkpu"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Sun 12/06/2026 15:38:48.48 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Sun 12/06/2026 21:00:03.18 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Sunday, 06-Dec-26 07:30:37 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AOnYtKgdBVpm9fTqgI2uFjY"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Sunday, 06-Dec-26 07:30:37 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AOnYtKgdBVpm9fTqgI2uFjY"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Sun 12/06/2026 21:00:37.63 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Mon 12/07/2026  9:00:02.21 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Sunday, 06-Dec-26 19:30:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AbDSzVrV7dNRiGkEYKwqBDu"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Sunday, 06-Dec-26 19:30:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AbDSzVrV7dNRiGkEYKwqBDu"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Mon 12/07/2026  9:00:36.87 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Mon 12/07/2026 15:20:13.10 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Monday, 07-Dec-26 01:50:47 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AJBUeyF83N_6b0if2c8-loc"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Monday, 07-Dec-26 01:50:47 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AJBUeyF83N_6b0if2c8-loc"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Mon 12/07/2026 15:20:47.25 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Mon 12/07/2026 21:00:02.32 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Monday, 07-Dec-26 07:30:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AodMbn7t-yB34h5cpBXhQEU"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Monday, 07-Dec-26 07:30:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AodMbn7t-yB34h5cpBXhQEU"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Mon 12/07/2026 21:00:36.33 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Tue 12/08/2026 10:11:59.74 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Monday, 07-Dec-26 20:42:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"Ab5TagZX6aG0pZNoBfMmkru"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Monday, 07-Dec-26 20:42:36 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"Ab5TagZX6aG0pZNoBfMmkru"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Tue 12/08/2026 10:12:35.73 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Tue 12/08/2026 15:00:02.58 
+======================================================== 
+Posting Next Reel... 
+
+> react-example@0.0.0 instagram:csv
+> tsx scripts/post_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+📊 Found 20 video records in D:\Hostiger_Deployment\Insta_video\videos_metadata.csv
+🎉 All videos in CSV have already been published to Instagram!
+Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #98] Number 5 - Five Apples (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-031-number-5-five-apples.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 5 - Five Apples! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with dig...
+
+💬 First comment with link:
+🎨 Color Number 5 - Five Apples online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.instagram.com/v19.0)...
+❌ Instagram Photo Publish Error: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Tuesday, 08-Dec-26 01:30:40 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AbJKEVOcp3SJbA7huUrN1QD"}}
+❌ Error publishing image #98: Failed to create Instagram Photo container: {"error":{"message":"Error validating access token: Session has expired on Sunday, 29-Nov-26 07:02:53 PST. The current time is Tuesday, 08-Dec-26 01:30:40 PST.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"AbJKEVOcp3SJbA7huUrN1QD"}}
+
+✨ Finished processing! 0 image(s) published.
+[Instagram Auto-Poster] Run finished: Tue 12/08/2026 15:00:39.20 
+ 
