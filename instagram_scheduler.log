@@ -8598,3 +8598,49 @@ Apne bacche ko yeh maz...
 
 ✨ Finished processing! 1 video(s) published.
 Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (11) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #99] Number 4 - Four Stars (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-030-number-4-four-stars.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 4 - Four Stars! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with digi...
+
+💬 First comment with link:
+🎨 Color Number 4 - Four Stars online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.facebook.com/v19.0)...
+   📦 Photo container created (ID: 18131839669955902).
+🎉 Instagram Photo Published! Media ID: 18083380649733478
+
+💬 Posting first comment with link to Instagram Media (18083380649733478)...
+   ✅ First comment posted successfully! Comment ID: 18182901922453311
+   💾 Updated D:\Hostiger_Deployment\Insta_video\images_metadata.csv with Instagram Media ID: 18083380649733478
+
+📦 Committing updated CSV to Git repository...
+📦 Committed repository changes (Update Instagram Media IDs in images_metadata.csv (1 posted))
+🚀 Pushing all updates (media, videos.db & CSVs) to GitHub (Singhak/insta_video)...
+✅ Git Push Successful!
+
+✨ Finished processing! 1 image(s) published.
+[Instagram Auto-Poster] Run finished: Fri 12/25/2026 21:01:58.94 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Sat 12/26/2026 21:02:21.31 
+======================================================== 
+Posting Next Reel... 
