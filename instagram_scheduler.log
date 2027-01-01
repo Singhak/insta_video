@@ -8920,3 +8920,53 @@ Aapke ghar ka remote sabse ajeeb jagah kahan mila hai? Comment ...
 
 ✨ Finished processing! 1 video(s) published.
 Posting Next Image... 
+
+> react-example@0.0.0 instagram:images
+> tsx scripts/post_images_csv_to_instagram.ts --next
+
+[dotenv@17.3.1] injecting env (11) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+📊 Found 128 image records in D:\Hostiger_Deployment\Insta_video\images_metadata.csv
+🎯 Ready to process 1 image(s)...
+
+===========================================================
+🖼️  [Image #102] Number 1 - One Sun (numbers)
+===========================================================
+🔗 Image URL: https://raw.githubusercontent.com/Singhak/insta_video/main/pin-027-number-1-one-sun.png
+📝 Caption preview:
+Free Printable Coloring Sheet: Number 1 - One Sun! 🎨✨
+
+Print this out for relaxing, high-contrast coloring at home or in class, or color it online with digital...
+
+💬 First comment with link:
+🎨 Color Number 1 - One Sun online or download free printable sheet:
+👉 https://coloro.in/app?category=numbers
+(Link also in bio! ✨)
+
+
+📸 Publishing Photo to Instagram (https://graph.facebook.com/v19.0)...
+   📦 Photo container created (ID: 18132697597955902).
+🎉 Instagram Photo Published! Media ID: 17988950775136195
+
+💬 Posting first comment with link to Instagram Media (17988950775136195)...
+   ✅ First comment posted successfully! Comment ID: 18086087141741170
+   💾 Updated D:\Hostiger_Deployment\Insta_video\images_metadata.csv with Instagram Media ID: 17988950775136195
+
+📦 Committing updated CSV to Git repository...
+📦 Committed repository changes (Update Instagram Media IDs in images_metadata.csv (1 posted))
+🚀 Pushing all updates (media, videos.db & CSVs) to GitHub (Singhak/insta_video)...
+✅ Git Push Successful!
+
+✨ Finished processing! 1 image(s) published.
+[Instagram Auto-Poster] Run finished: Wed 12/30/2026 21:43:57.45 
+ 
+======================================================== 
+[Instagram Auto-Poster] Run started: Thu 12/31/2026 21:00:03.31 
+======================================================== 
+Posting Next Reel... 
+^C======================================================== 
+[Instagram Auto-Poster] Run started: Fri 01/01/2027 22:33:57.57 
+======================================================== 
+Posting Next Reel... 
